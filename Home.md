@@ -1,1 +1,1 @@
-Welcome to the design-patterns wiki!
+# Master all the design patterns with code examples
